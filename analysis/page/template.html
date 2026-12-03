@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replies to the EDPB consultation on anonymisation</title>
+<meta property="og:title" content="Replies to the EDPB consultation on anonymisation">
+<meta property="og:description" content="A description of the 174 submissions to the EDPB consultation on draft Guidelines 02/2026 on Anonymisation, made with Claude Opus 5.5.">
+<meta property="og:type" content="website">
+<meta name="description" content="A description of the 174 submissions to the EDPB consultation on draft Guidelines 02/2026 on Anonymisation, made with Claude Opus 5.5.">
+<style>
+/*FONT*/
+/* VOICE  a data appendix: describes, does not argue; says what was counted and what was judged
+   IDEA   the consultation as a dataset: record level first, one dot per reply, regrouped on demand
+   PICTURE diverging dot chart of all replies, loosen to tighten
+   COLOUR EU-flag gold field, navy ink, orange (loosen) against blue (tighten)
+   TYPE   Schibsted Grotesk throughout; LAYOUT one column of charts, full-bleed gold head */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1430);--ink:light-dark(#0b1b4d,#eef1fb);--mute:light-dark(#525c7a,#a9b3d3);--line:light-dark(#dfe3ee,#2c3668);--soft:light-dark(#f3f5fa,#171e45);
+--band:light-dark(#ffcc00,#1d2c80);--bandink:light-dark(#0b1b4d,#ffffff);--bandline:light-dark(#0b1b4d,#8fa0e8);
+--m2:light-dark(#c2410c,#f0803f);--m1:light-dark(#f0a27c,#9a4f2e);--z:light-dark(#6f7789,#8b93a7);--p1:light-dark(#8fb0f5,#3d5fa8);--p2:light-dark(#1d4ed8,#7aa5ff);
+--bar:light-dark(#2b3a73,#a5b4ea);--link:light-dark(#1b3fa8,#a9bfff);
+--h0:light-dark(#fffaf0,#151b40);--h1:light-dark(#fff3c4,#2b3163);--h2:light-dark(#ffe58a,#4a4f63);--h3:light-dark(#ffd23d,#7d7445);--h4:light-dark(#f5b800,#c29a1e);--hink:light-dark(#0b1b4d,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(20px,3vw)}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.1;letter-spacing:-.012em}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:750;max-width:20ch;line-height:1.04}
+h2{font-size:clamp(25px,2.8vw,34px);font-weight:700;max-width:26ch}
+h3{font-size:18px;font-weight:700;letter-spacing:0;line-height:1.3}
+p{margin:0;max-width:68ch}a{color:var(--link);text-underline-offset:2px}
+.head{background:var(--band);color:var(--bandink);padding-block:clamp(28px,4vw,52px) clamp(24px,3vw,36px)}
+.headgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:end}
+.head p{font-size:17px}.head a{color:inherit}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(24px,3vw,36px);border-top:2px solid var(--bandline)}
+.figs div{padding:12px 16px 0 0}.figs b{display:block;font-size:clamp(26px,3vw,36px);font-weight:750;line-height:1.1;letter-spacing:-.02em}.figs span{font-size:14px;line-height:1.35;display:block;max-width:24ch}
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:12px 0;font-size:14px;font-weight:600;color:var(--mute);text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a.on{color:var(--ink);border-color:var(--h4)}
+section{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}section.first{border-top:0;padding-top:28px}
+.lede{margin-top:12px;color:var(--mute);font-size:17px}.lede b{color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,64px);margin-top:32px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,48px);margin-top:32px}
+.note{font-size:14px;color:var(--mute);margin-top:10px;line-height:1.45}
+.bar-ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:20px 0 14px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn,select,input[type=search]{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 13px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:hover,.btn:hover,select:hover{border-color:var(--mute)}
+select,input[type=search]{font-size:16px;max-width:100%}input[type=search]{cursor:text;min-width:min(280px,100%)}
+:focus-visible{outline:3px solid var(--h4);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute)}.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:12px;height:12px;border-radius:50%;flex:none;display:inline-block}.sw.sq{border-radius:3px}
+svg{display:block;width:100%;overflow:visible}svg text{font-family:inherit;fill:var(--ink)}
+.dot{cursor:pointer;transition:transform .7s cubic-bezier(.3,.7,.2,1)}
+.hb{display:grid;gap:7px;margin-top:14px;align-content:start}#countries{row-gap:0;margin-top:18px}#countries>.hb{margin-top:7px}.steps+.two ul{padding-left:1.15em;margin:8px 0;font-size:15px;line-height:1.5}.steps+.two li+li{margin-top:6px}
+.hb button,.hb .r{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:15px;line-height:1.25;width:100%;min-height:24px}
+.hb button{cursor:pointer}.hb button:hover .f{filter:brightness(1.18)}.hb button:focus-visible{outline:3px solid var(--h4)}
+.hb .tr{height:14px;display:block}.hb .f{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--bar)}.hb .v{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.iss{display:grid;gap:3px;margin-top:8px}
+.irow{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 3.2em;gap:14px;align-items:center;padding:4px 0}
+.irow>.l{font-size:15px;line-height:1.25}.irow .tr{position:relative;height:22px;margin-bottom:3px}
+.irow .tr::before{content:"";position:absolute;top:-4px;bottom:-4px;left:var(--zero);width:1px;background:var(--line)}
+.irow button{all:unset;position:absolute;top:0;height:22px;box-sizing:border-box;cursor:pointer;font-size:13px;font-weight:650;display:flex;align-items:center;justify-content:center;color:#fff;border-right:2px solid var(--bg)}
+.irow button:hover{filter:brightness(1.12)}.irow button:focus-visible{outline:3px solid var(--h4);z-index:2}
+.irow .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px}th{text-align:left;font-weight:650;vertical-align:bottom}td,th{padding:7px 8px}
+.scroll{overflow-x:auto;margin-top:14px}
+.heat td{text-align:center;font-variant-numeric:tabular-nums;border:2px solid var(--bg);min-width:58px;border-radius:4px;color:var(--ink)}.heat th{font-size:13px;line-height:1.2}.heat tbody th{font-weight:500;font-size:14px;white-space:nowrap}.heat td.h4{color:light-dark(#0b1b4d,#0f1430);font-weight:650}
+.tbl th{border-bottom:2px solid var(--ink)}.tbl td{border-bottom:1px solid var(--line);vertical-align:top}.tbl .n{text-align:right;white-space:nowrap;font-weight:600}.tbl th.n{white-space:normal}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);margin-top:22px;align-items:start}
+.card{all:unset;box-sizing:border-box;display:block;width:100%;padding:14px 0;border-top:1px solid var(--line);cursor:pointer}.card:hover h3{text-decoration:underline;text-underline-offset:3px}.card[aria-pressed=true]{background:var(--soft);box-shadow:-14px 0 0 var(--soft),14px 0 0 var(--soft)}.card:focus-visible{outline:3px solid var(--h4)}
+.card p{font-size:14px;color:var(--mute);margin-top:3px;line-height:1.45}.card .mini{display:flex;gap:2px;height:8px;margin-top:9px}.card .mini i{display:block;border-radius:2px}
+.card .top{display:flex;justify-content:space-between;gap:14px;align-items:baseline}.card .top b{font-variant-numeric:tabular-nums}
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,48px);margin-top:30px}
+.voices h3{padding-bottom:8px;border-bottom:4px solid}.voices blockquote{margin:0;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.42}
+.voices button{all:unset;display:block;margin-top:8px;font-size:14px;color:var(--mute);cursor:pointer;text-decoration:underline;text-underline-offset:2px}.voices button:focus-visible{outline:3px solid var(--h4)}
+.ctl{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:20px}.ctl .wide{grid-column:span 2}.ctl>*{width:100%}
+.list{margin-top:6px}.row{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:14px minmax(0,17em) minmax(0,1fr) 6em;gap:14px;padding:13px 0;border-top:1px solid var(--line);cursor:pointer;align-items:start}
+.row:hover{background:var(--soft)}.row:focus-visible{outline:3px solid var(--h4)}.row .sw{margin-top:6px}.row b{display:block;line-height:1.3}.row small{font-size:13px;color:var(--mute);line-height:1.4;display:block}.row .s{font-size:15px;line-height:1.45}.row .w{text-align:right;font-size:14px;color:var(--mute);white-space:nowrap}
+dialog{border:0;border-radius:10px;padding:0;width:min(720px,94vw);max-height:88vh;background:var(--bg);color:var(--ink);box-shadow:0 20px 70px rgba(5,12,45,.4)}dialog::backdrop{background:rgba(8,14,48,.55)}
+.dlg{padding:26px clamp(20px,4vw,36px) 32px;overflow-wrap:anywhere}.dlg h2{font-size:26px;max-width:none;padding-right:44px}.dlg dl{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:5px 14px;font-size:15px;margin:16px 0}.dlg dt{color:var(--mute)}.dlg dd{margin:0}.dlg blockquote{margin:16px 0;padding:14px 18px;background:var(--soft);border-radius:6px;font-size:16px}.dlg ul{margin:6px 0 0;padding-left:1.15em}.dlg h3{margin-top:18px}
+.x{position:sticky;float:right;top:12px;margin:12px 12px 0 0;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;z-index:2}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.pills span{font-size:13px;padding:3px 9px;border-radius:4px;border:1px solid var(--line);display:inline-flex;gap:7px;align-items:center}
+#tip{position:fixed;z-index:60;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:6px;padding:9px 12px;font-size:14px;line-height:1.35;max-width:300px;opacity:0;transition:opacity .12s;left:0;top:0}#tip b{display:block}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600;min-height:32px}
+.meth p,.meth li{font-size:15px;line-height:1.55}.meth ul{padding-left:1.15em;margin:8px 0;max-width:72ch}.meth h3{margin-top:22px}
+footer{background:var(--band);color:var(--bandink);padding:28px 0 36px;font-size:15px}footer a{color:inherit}
+@media(max-width:900px){.headgrid,.two,.cards,.voices{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:14px minmax(0,1fr)}.row .s,.row .w{grid-column:2;text-align:left}nav{position:static}html{scroll-padding-top:12px}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0}.irow{grid-template-columns:minmax(0,1fr) 2.6em;gap:2px 10px;padding:7px 0}.irow .l{grid-column:1}.irow .v{grid-column:2;grid-row:1}.irow .tr{grid-column:1/-1}.hb button,.hb .r{grid-template-columns:minmax(0,8.4em) minmax(0,1fr) 2.4em;gap:9px;font-size:14px}.ctl .wide{grid-column:auto}.ctl{grid-template-columns:minmax(0,1fr)}.dlg dl{grid-template-columns:minmax(0,1fr);gap:0}.dlg dd{margin-bottom:7px}table{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.dot,#tip{transition:none}}
+
+.warn{background:light-dark(#0b1b4d,#ffcc00);color:light-dark(#ffffff,#0b1b4d);font-size:16px;line-height:1.5}
+.warn .wrap{padding-block:14px;display:flex;gap:14px;align-items:flex-start}.warn svg{flex:none;width:26px;height:26px;margin-top:1px}.warn p{max-width:96ch}.warn a{color:inherit;font-weight:650;white-space:nowrap}
+.src{max-width:none;margin-top:10px;font-size:14px;color:var(--mute);display:flex;gap:8px;align-items:center}.src i{width:10px;height:10px;flex:none;border:2px solid var(--bar);border-radius:2px}.src.ai i{background:repeating-linear-gradient(45deg,var(--bar) 0 2px,transparent 2px 4px)}.src.ct i{background:var(--bar)}
+.steps{counter-reset:s;list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(28px,5vw,64px)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);font-size:15px;line-height:1.5}.steps li::before{content:counter(s);font-size:22px;font-weight:750;line-height:1.1}.steps h3{font-size:16px;margin-bottom:3px}
+.mapgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,56px);align-items:start;margin-top:26px}
+:root{--mine:light-dark(#ffc400,#ffcc00);--mineo:light-dark(#0b1b4d,#0f1430)}.star{width:15px;height:15px;display:inline-block;vertical-align:-2px;margin-left:5px;flex:none}.star path,.starp{fill:var(--mine);stroke:var(--mineo);stroke-width:1.2;stroke-linejoin:round}
+.mineline{padding-block:14px 0;font-size:15px}.mineline .star{margin:0 6px 0 0;width:17px;height:17px;vertical-align:-3px}.mineline button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:2px;color:var(--link)}.mineline button:focus-visible{outline:3px solid var(--h4)}
+.irow .tr .dm{position:absolute;top:18px;width:13px;height:13px;margin:0 0 0 -6.5px;pointer-events:none;z-index:1}
+.land{fill:light-dark(#eceff6,#1a2150)}.inl{fill:light-dark(#cfd6ea,#33407f);stroke:var(--bg);stroke-width:.8}
+.pt{fill:var(--bar);stroke:var(--bg);stroke-width:1.5;cursor:pointer}.pt:hover{fill:var(--link)}
+@media(max-width:900px){.steps,.mapgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<aside class="warn" aria-label="Warning"><div class="wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22 20.5H2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><b>Made by an AI model and not checked by a person.</b> Claude Opus 5.5 produced this page end to end: it read and labelled the submissions, ran the counts, and wrote the charts and text. Some of it will be wrong. Treat it as a first orientation, and read the original submissions before relying on or quoting anything here. <a href="#method">How it was made</a></p></div></aside>
+<header class="head"><div class="wrap">
+<div class="headgrid">
+<h1>Replies to the EDPB consultation on anonymisation</h1>
+<div><p>Draft <a href="https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en">Guidelines 02/2026 on Anonymisation</a> were open for comment from 8 July to 30 October 2026. This page describes the {{n}} submissions: who sent them, from where, how long they are, which topics they raise and how their wording groups.</p></div>
+</div>
+<div class="figs">
+<div><b>{{n}}</b><span>submissions, of which {{nb}} are distinct replies</span></div>
+<div><b>{{countries}}</b><span>countries; {{eu}} submissions come from EU member states</span></div>
+<div><b>{{medianf}}</b><span>words in the median reply</span></div>
+<div><b>512,000</b><span>words in all replies together, approximately</span></div>
+</div></div></header>
+<nav aria-label="Sections"><div class="wrap"><a href="#who">Stakeholders</a><a href="#countries-sec">Countries</a><a href="#length">Length</a><a href="#replies">Direction</a><a href="#topics">Topics</a><a href="#draft">Citations</a><a href="#clusters">Text groups</a><a href="#shared">Shared text</a><a href="#voices">Quotes</a><a href="#browse">Browse all</a><a href="#method">Method</a></div></nav>
+<main>
+<div class="wrap mineline" id="mineline"></div>
+<section class="first" id="who"><div class="wrap">
+<h2>Stakeholders and sectors</h2><p class="src ai"><i></i>Box ticked: from the EDPB listing. Stakeholder type and sector: judged by Claude Opus 5.5</p>
+<p class="lede">Filers choose a category on the EDPB form. The model also recorded whom each document speaks for, using eight types, and a sector. The category and the recorded type differ for {{moved}} of {{n}} submissions; the table shows how they line up.</p>
+<div class="two"><div><h3>Stakeholder type</h3><div class="hb" id="types"></div><p class="note">All {{n}} submissions. The form has no box for law firms and consultancies; the 12 that ticked “company” are shown as a separate type and not counted as a difference.</p></div>
+<div><h3>Sector</h3><div class="hb" id="sectors"></div></div></div>
+<h3 style="margin-top:40px">Box ticked on the form, by stakeholder type</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table class="heat" id="recl"></table></div>
+</div></section>
+
+<section id="countries-sec"><div class="wrap">
+<h2>Countries</h2><p class="src ct"><i></i>Counted from the files and the EDPB listing</p>
+<p class="lede">Country as given on the form. Circle area is proportional to the number of submissions. Select a circle or a bar to list them.</p>
+<div class="mapgrid"><div><h3>Europe</h3><div id="emap" style="margin-top:10px"></div></div><div><h3>World</h3><div id="wmap" style="margin-top:10px"></div><p class="note">Shaded on the Europe map: countries with at least one submission. Borders of other countries are not drawn. The two maps use different circle scales, and the world map shows the 24 European countries as one circle. Outlines: Natural Earth.</p></div></div>
+<div class="two" id="countries"></div>
+</div></section>
+
+<section id="length"><div class="wrap">
+<h2>Length of the replies</h2><p class="src ct"><i></i>Length counted from the files; stakeholder type judged by Claude Opus 5.5</p>
+<p class="lede">Each dot is one reply, placed by its number of words on a logarithmic scale. The line marks the median of each stakeholder type. Across all {{nb}} replies the median is {{medianf}} words, and {{over5k}} replies have more than 5,000. The total is about 512,000 words, counting a report attached to two replies once.</p>
+<div id="len" style="margin-top:22px"></div>
+<div class="two"><div><h3>Longest</h3><div id="longest"></div></div><div><h3>Shortest</h3><div id="shortest"></div></div></div>
+<p class="note">Words as filed, after removing running headers. The two longest entries contain the same attached report. The two annotated copies of the draft count only their margin notes. The one reply under 150 words is drawn at the left edge.</p>
+</div></section>
+
+<section id="replies"><div class="wrap">
+<h2>Direction of the replies</h2><p class="src ai"><i></i>Judged by Claude Opus 5.5 from reading the texts</p>
+<p class="lede">Each dot is one reply, placed on a five-step scale. “Looser” means the reply mainly describes the draft as too strict, too broad or too burdensome. “Tighter” means it mainly asks for more protection or warns of loopholes. “Neither way” covers balanced, technical and clarifying replies. {{loosen}} replies were placed on the looser side, {{neutral}} in the middle and {{tight}} on the tighter side.</p>
+<div class="bar-ctl"><span>Group by</span><div class="seg" id="groupby" role="group" aria-label="Group dots by"></div></div>
+<div class="legend" id="dirleg"></div>
+<div id="unit" style="margin-top:14px"></div>
+<p class="note">Hover for details, or select a dot to open the reply.</p>
+</div></section>
+
+<section id="topics"><div class="wrap">
+<h2>Topics raised</h2><p class="src ai"><i></i>Judged by Claude Opus 5.5 from reading the texts</p>
+<p class="lede">For each topic a reply discusses, the model recorded one position: asks to loosen the draft, asks to clarify it, endorses it, or asks to tighten it. On average a reply raises {{avgiss}} of the 27 topics.</p>
+<div class="bar-ctl"><label>Replies from <select id="itype"></select></label><label>Sort by <select id="isort"><option value="n">Number of replies</option><option value="l">Loosen</option><option value="c">Clarify</option><option value="t">Endorse or tighten</option></select></label></div>
+<div class="legend"><span><i class="sw sq" style="background:var(--m2)"></i>Loosen</span><span><i class="sw sq" style="background:var(--z)"></i>Clarify</span><span><i class="sw sq" style="background:var(--p1)"></i>Endorse the draft</span><span><i class="sw sq" style="background:var(--p2)"></i>Tighten</span></div>
+<div class="iss" id="issues"></div>
+<p class="note">Bars are centred on the “clarify” group. The figure at the right is the number of replies raising the topic. Select a segment to list those replies. A star marks the position recorded for my reply. A 27th topic, a ban on re-identification, was raised by two replies and is not drawn.</p>
+<h3 style="margin-top:44px">Share of each stakeholder type raising a topic</h3>
+<p class="note" style="margin-top:4px">Stronger gold means a larger share. In types with fewer than ten replies, one reply moves the share by more than ten points.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table class="heat" id="iheat"></table></div>
+</div></section>
+
+<section id="draft"><div class="wrap">
+<h2>Paragraphs, examples and sources cited</h2><p class="src ct"><i></i>Counted from the files and the EDPB listing</p>
+<p class="lede">{{citing}} of {{nb}} replies cite the draft by paragraph number. Bars show how many replies cite each of its 103 paragraphs. Hover over a bar to read the start of the paragraph. The gold strip under the bars marks paragraphs cited in my reply; a star in the lists below marks what it cites or uses.</p>
+<div id="pchart" style="margin-top:26px"></div>
+<div class="two"><div><h3>Ten most cited paragraphs</h3><table class="tbl" id="ptab" style="margin-top:10px"></table></div>
+<div><h3>Ten most cited worked examples</h3><div class="hb" id="exs"></div>
+<h3 style="margin-top:32px">Selected sources</h3><div class="hb" id="cites"></div></div></div>
+<h3 style="margin-top:40px">Selected terms</h3>
+<p class="note">How often each term appears in the draft, and the number of replies using it at least once. The terms were chosen by the model.</p>
+<table class="tbl" id="vocab" style="margin-top:8px;max-width:720px"></table>
+</div></section>
+
+<section id="clusters"><div class="wrap">
+<h2>Replies grouped by wording</h2><p class="src ai"><i></i>Grouped by script; group names by Claude Opus 5.5</p>
+<p class="lede">An automatic grouping by vocabulary, without stakeholder or direction labels, gave eight groups. Nearby dots use similar words. The borders are soft, and many replies would fit more than one group. Colour shows direction.</p>
+<div class="legend" id="dirleg2" style="margin-top:18px"></div>
+<div id="map" style="margin-top:10px"></div>
+<p class="note">Select a group below to highlight it on the map.</p>
+<div class="cards" id="ccards"></div>
+</div></section>
+
+<section id="shared"><div class="wrap">
+<h2>Text shared between submissions</h2><p class="src ct"><i></i>Counted from the files and the EDPB listing</p>
+<p class="lede">Every pair was compared by ten-word sequences, leaving out wording from the draft. This gave two repeated filings, one report attached twice and three pairs with shared passages. Other overlaps were one respondent’s own papers, or quotations of the GDPR and court rulings. The last three rows were noted while reading.</p>
+<table class="tbl" id="shtab" style="margin-top:22px"></table>
+</div></section>
+
+<section id="voices"><div class="wrap">
+<h2>Selected quotes</h2><p class="src ai"><i></i>Verbatim; chosen by Claude Opus 5.5</p>
+<p class="lede">Twelve short quotes, four from each side of the direction scale and four from the middle. They illustrate the scale and are not a representative sample.</p>
+<div class="voices" id="vq"></div>
+</div></section>
+
+<section id="browse"><div class="wrap">
+<h2>Browse all {{n}} submissions</h2><p class="src ai"><i></i>Summaries, requests and labels by Claude Opus 5.5; other details from the EDPB listing</p>
+<p class="lede">Search names, summaries and requests, or combine filters. Each entry opens with a summary, main requests, a quote and a link to the PDF on the EDPB site.</p>
+<div class="ctl" id="ctl"></div>
+<div class="bar-ctl"><span id="cnt" aria-live="polite" style="font-weight:600"></span><button class="btn" id="clr">Clear filters</button><button class="btn" id="csv">Copy list as CSV</button></div>
+<div class="list" id="list"></div><button class="btn" id="more" style="margin-top:16px">Show 30 more</button>
+</div></section>
+<section id="method"><div class="wrap">
+<h2>How this page was made</h2>
+<p class="lede">Every step below was carried out by Claude Opus 5.5 in one working session, apart from downloading the PDFs. A filled square under a section heading marks results that were counted; a striped square marks results that rest on the model’s reading.</p>
+<ol class="steps">
+<li><div><h3>Collect</h3>The {{n}} PDFs come from the EDPB consultation page. Name, category, country and time were read from the EDPB listing and matched to the PDFs by feedback number, with none left over on either side.</div></li>
+<li><div><h3>Extract the text</h3>Text was taken from each PDF and repeated headers and footers were removed. One scanned file and three with damaged fonts went through OCR. Two submissions are annotated copies of the draft; only their notes were kept.</div></li>
+<li><div><h3>Count</h3>Words, pages and countries were counted by script. Cited paragraphs, worked examples, sources and terms were found by pattern search. A first check of 45 paragraph matches showed some court-judgment paragraphs, so the filter was tightened. In a second check of 47, one remained, in a file left out of the counts.</div></li>
+<li><div><h3>Write a codebook</h3>After reading the draft Guidelines and the opening pages of 13 submissions, the model fixed a codebook: 8 stakeholder types, 17 sectors, 3 levels of tone, a five-step direction scale and 27 topics with four possible positions.</div></li>
+<li><div><h3>Read and label</h3>Ten parallel instances of the model each read about 17 submissions, balanced by length and shuffled, and recorded the labels, a summary, the main requests and one quote. Documents over about 9,000 words were partly skimmed.</div></li>
+<li><div><h3>Check the labels</h3>A script checked that labels used allowed values and that each quote appears in its source; in one, letters lost in the PDF’s font were restored. Another instance labelled 20 random submissions of 400 to 7,000 words again, without seeing the first result. The two agreed on which topics are present (κ = 0.92), the position on shared topics (κ = 0.87) and direction (same step in 90%, never more than one step apart).</div></li>
+<li><div><h3>Group by wording</h3>Word and word-pair frequencies (TF-IDF, reduced to 40 dimensions) were clustered with 80 k-means runs on random 85% subsets and combined. Of nine groups, one held a single reply and was merged. The model named the groups. Four replies in French, German and Danish were placed by their English summaries and topics.</div></li>
+<li><div><h3>Compare and build</h3>Every pair of submissions was compared by ten-word sequences to find shared text. The model then wrote this page, opened it in a browser at several sizes and checked figures in the text against the data.</div></li>
+</ol>
+<div class="two"><div><h3>What to keep in mind</h3><ul>
+<li>Both rounds of labelling used the same model. Agreement shows consistency, not correctness. No person labelled a sample.</li>
+<li>Direction, tone and topics compress detailed positions into one label. Of the {{n}} codings, the model rated 36 as medium and 3 as low confidence.</li>
+<li>Submission 1734, marked with a star, is my reply (a joint response). It was labelled the same way as the others.</li>
+<li>The choice of topics, terms and quotes is the model’s. Another analyst would choose differently.</li></ul></div>
+<div><h3>What is and is not counted</h3><ul>
+<li>Two filings repeat another filing and are counted once. Three older papers attached by one respondent are left out. Direction, topic, length and citation figures therefore use {{nb}} replies; stakeholder and country figures use all {{n}}.</li>
+<li>The text groups are loosely separated (silhouette about 0.06). The map is a t-SNE projection, where only neighbourhoods carry meaning.</li>
+<li>A consultation is not a survey. One reply may speak for one person or for many members.</li></ul></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Produced end to end by Claude Opus 5.5 on 3 December 2026 and not checked by a person. Source: <a href="https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en">EDPB consultation page</a>. Not affiliated with the EDPB.</p></div></footer>
+<dialog id="dlg" aria-label="Submission details"><button class="x" aria-label="Close" id="dx">×</button><div class="dlg" id="dbody"></div></dialog>
+<div id="tip" role="status"></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+/*JS*/
+</script>
+</body></html>
