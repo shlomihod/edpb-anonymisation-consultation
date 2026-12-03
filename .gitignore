@@ -1,3 +1,5 @@
 .DS_Store
 # The submissions themselves are published by the EDPB and are not redistributed here
 edpb-*/
+submissions/
+*.pdf
