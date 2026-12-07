@@ -112,7 +112,7 @@ footer{background:var(--band);color:var(--bandink);padding:28px 0 36px;font-size
 @media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0}.irow{grid-template-columns:minmax(0,1fr) 2.6em;gap:2px 10px;padding:7px 0}.irow .l{grid-column:1}.irow .v{grid-column:2;grid-row:1}.irow .tr{grid-column:1/-1}.hb button,.hb .r{grid-template-columns:minmax(0,8.4em) minmax(0,1fr) 2.4em;gap:9px;font-size:14px}.ctl .wide{grid-column:auto}.ctl{grid-template-columns:minmax(0,1fr)}.dlg dl{grid-template-columns:minmax(0,1fr);gap:0}.dlg dd{margin-bottom:7px}table{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.dot,#tip{transition:none}}
 
-.warn{--wbg:light-dark(#0b1b4d,#ffcc00);background:var(--wbg);color:light-dark(#ffffff,#0b1b4d);font-size:18px;line-height:1.5}
+.warn{position:sticky;top:0;z-index:30;--wbg:light-dark(#0b1b4d,#ffcc00);background:var(--wbg);color:light-dark(#ffffff,#0b1b4d);font-size:18px;line-height:1.5}
 .warn .wrap{padding-block:20px;display:flex;gap:20px;align-items:center}.warn svg{flex:none;width:46px;height:46px}.warn svg .m{stroke:var(--wbg)}.warn p{max-width:96ch}.warn b{display:block;font-size:20px;line-height:1.35;margin-bottom:3px}.warn a{color:inherit;font-weight:650;white-space:nowrap}
 @media(max-width:600px){.warn .wrap{gap:14px;align-items:flex-start}.warn svg{width:34px;height:34px;margin-top:2px}.warn{font-size:16px}.warn b{font-size:18px}}
 .src{max-width:none;margin-top:10px;font-size:14px;color:var(--mute);display:flex;gap:8px;align-items:center}.src i{width:10px;height:10px;flex:none;border:2px solid var(--bar);border-radius:2px}.src.ai i{background:repeating-linear-gradient(45deg,var(--bar) 0 2px,transparent 2px 4px)}.src.ct i{background:var(--bar)}
@@ -128,6 +128,7 @@ footer{background:var(--band);color:var(--bandink);padding:28px 0 36px;font-size
 </style>
 </head>
 <body>
+<div class="top">
 <aside class="warn" aria-label="Warning"><div class="wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 22.4 20.8H1.6Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path class="m" d="M12 9v5.6M12 17.6v.3" fill="none" stroke-width="2.4" stroke-linecap="round"/></svg><p><b>Made by an AI model and only lightly checked by a human.</b> Claude Opus 5.5 produced this page end to end: it read and labelled the submissions, ran the counts, and wrote the charts and text. Some of it will be wrong. Treat it as a first orientation, and read the original submissions before relying on or quoting anything here. <a href="#method">How it was made</a></p></div></aside>
 <header class="head"><div class="wrap">
 <div class="headgrid">
@@ -140,6 +141,7 @@ footer{background:var(--band);color:var(--bandink);padding:28px 0 36px;font-size
 <div><b>2,307</b><span>words in the median reply</span></div>
 <div><b>512,000</b><span>words in all replies together, approximately</span></div>
 </div></div></header>
+</div>
 <nav aria-label="Sections"><div class="wrap"><a href="#who">Stakeholders</a><a href="#countries-sec">Countries</a><a href="#length">Length</a><a href="#replies">Direction</a><a href="#topics">Topics</a><a href="#draft">Citations</a><a href="#clusters">Text groups</a><a href="#shared">Shared text</a><a href="#voices">Quotes</a><a href="#browse">Browse all</a><a href="#method">Method</a></div></nav>
 <main>
 <div class="wrap mineline" id="mineline"></div>
